@@ -4,16 +4,11 @@
 
 ## Models tried
 
+```markdown
 | Model    | Params | Memory | Disk Space |\
 | -------- | ------- | ------- | ------- |\
 | deepseek-r1:32b  | 32b    |  | 21.2Gb |\
 
-```markdown
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 ```
 
 ## Launch Ollama WebUI
