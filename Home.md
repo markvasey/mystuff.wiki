@@ -11,3 +11,4 @@
 * [Common Docker Commands](https://github.com/markvasey/mystuff/wiki/Docker-Commands)
 * [Common Ollama Commands](https://github.com/markvasey/mystuff/wiki/Ollama-Commands)
 * [Common MySQL Commands](https://github.com/markvasey/mystuff/wiki/MySQL-Commands)
+* [Open WebUI](https://github.com/markvasey/mystuff/wiki/Open-WebUI) - Ollama
