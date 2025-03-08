@@ -5,9 +5,9 @@
 ## Models tried
 
 
-| Model    | Params | Memory | Disk Space |
-| -------- | ------- | ------- | ------- |
-| deepseek-r1:32b  | 32 billion    | 21.2 Gb | ... |
+| Model    | Params | Memory | Disk Space | Query | Response Time |
+| -------- | ------- | ------- | ------- | ------- | ------- |
+| deepseek-r1:32b  | 32 billion    | 21.2 Gb | ... | Tell me an interesting fact about the Romans | 5 minutes (~1 word / second) |
 
 
 
