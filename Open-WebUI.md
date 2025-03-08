@@ -16,7 +16,7 @@
 
 | Model    | Params | Memory | Disk Space | Query | CPU Intensive | Response Time |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| deepseek-r1:32b  | 32 billion    | 21.2 Gb | 31 Gb | Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy? | 16 cores, 100%x | 5 minutes (~1 word / second) |
+| deepseek-r1:32b  | 32 billion    | 21.2 Gb | 31 Gb | Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy? | 16 cores, 100%x | 5 minutes (~1 word / second) <br> 13 minutes|
 
 
 
