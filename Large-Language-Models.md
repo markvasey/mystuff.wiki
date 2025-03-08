@@ -1,9 +1,9 @@
 ## Models tried
 
 
-| Model    | Params | Memory | Disk Space | Query | Answer | CPU Intensive | Response Time | Power<br>(watt-hour) |
+| Model    | Params<br>(bn) | Memory<br>(Gb) | Disk Space | Query<br>(words) | Answer | CPU Intensive | Response Time<br>(mins) | Power<br>(watt-hour) |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| deepseek-r1:32b  | 32 billion    | 21.2 Gb | 31 Gb | Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy?<br>Summarise 27Kb text upload | 468 words<br>611 words<br>xx words | 16 cores, 100%x | 5 minutes (~1 word / second) <br> 13 minutes<br> xx minutes| 5kW<br>15kW<br>x kW
+| deepseek-r1:32b  | 32    | 21.2 Gb | 31| Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy?<br>Summarise 27Kb text upload | 468<br>611<br>xx | 16 cores, 100%x | 5 (~1 word / second) <br> 13<br> xx| 5<br>15<br>x 
 
 [Word counter](https://www.grammarly.com/word-counter?utm_source=google&utm_medium=cpc&utm_campaign=22269333103&utm_content=707332485571&utm_term=&target=&targetid=dsa-1999151093501&adgroup=174491959879&device=c&matchtype=&placement=&network=g&extension=&clickid=Cj0KCQiA8q--BhDiARIsAP9tKI1MyqhumlpX3skFjylPXwJ-KXICQNAjesKbMmXWcKW_eQlcEXmEhv4aArHKEALw_wcB&gad_source=1&gclid=Cj0KCQiA8q--BhDiARIsAP9tKI1MyqhumlpX3skFjylPXwJ-KXICQNAjesKbMmXWcKW_eQlcEXmEhv4aArHKEALw_wcB&gclsrc=aw.ds)
 
