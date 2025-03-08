@@ -1,1 +1,1 @@
-# [Common Linux Commands](https://github.com/markvasey/mystuff/wiki/Common-Linux-Commands)
+# [Common Linux Commands](https://github.com/markvasey/mystuff/wiki/Linux-Commands)
