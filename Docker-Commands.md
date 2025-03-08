@@ -6,5 +6,5 @@
 
 ## Show Docker Status
 
-`sudo systemctl status docker`\\
+`sudo systemctl status docker`//
 Note: press q to exit!> 
