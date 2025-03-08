@@ -3,7 +3,7 @@
 
 | Model    | Params<br>(bn) | Memory<br>(GB) | Disk Space<br>(GB) | Query | Answer<br>(words) | CPU Intensive | Response Time<br>(mins) | Power<br>(watt-hour) |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| deepseek-r1:32b  | 32    | 21.2 | 31| Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy?<br>Summarise <27KB text upload> | 468<br>611<br>xx | 16 cores @ 100% | 5 <br> 13<br> xx| 5<br>15<br>x 
+| deepseek-r1:32b  | 32    | 21.2 | 31| Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy?<br>Summarise <27KB text upload> | 468<br>611<br>DNF | 16 cores @ 100% | 5 <br> 13<br> xx| 5<br>15<br>>1 hour 
 
 * No faster than ~1 word / second
 
