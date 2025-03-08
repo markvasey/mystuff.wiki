@@ -1,4 +1,4 @@
-# Common Linux Commands
+# Common Commands
 
 ## Make file executable
 `chmod +x <filename>`
