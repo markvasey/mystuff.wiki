@@ -34,6 +34,10 @@
 
 `du -h / | grep '[0-9\,]\+G'`
 
+## Clean up unused packages
+
+`sudo apt autoclean`
+
 ## Create partition table on USB drive
 `parted /dev/sdb  mklabel gpt`\
 `parted /dev/sdb  mkpart primary 0% 100%`\
