@@ -31,5 +31,5 @@ This changes the root password to "password"
 
 ### Logging into mysql with root and password:
 
-`sudo mysql -u root -p`
+`sudo mysql -u root -p`\
 then enter "password"
