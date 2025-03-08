@@ -12,6 +12,13 @@
 
 ```
 
+```markdown
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+```
+
 ## Launch Ollama WebUI
 1. Open your browser
 1. Go to: http://0.0.0.0:3000
