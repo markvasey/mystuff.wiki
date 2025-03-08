@@ -6,7 +6,7 @@
 
 | Model    | Params | Memory | Disk Space |\
 | -------- | ------- | ------- | ------- |\
-| deepseek-r1:32b  | 32b    |  |  |\
+| deepseek-r1:32b  | 32b    |  | 21.2Gb |\
 
 
 ## Launch Ollama WebUI
