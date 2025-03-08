@@ -1,6 +1,7 @@
 # Common Commands
 
 [DevOps Intsall blog](https://blog.devops.dev/mysql-installation-and-configuration-on-linux-mint-a01759a1e30a)
+[Installing Graphical MS SQL Clients](https://askubuntu.com/questions/788197/graphical-ms-sql-clients-for-a-ubuntu-desktop)
 
 ## Get version
 `mysql --version`
