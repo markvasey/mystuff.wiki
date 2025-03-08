@@ -1,7 +1,7 @@
 # Common Linux Commands
 
 ## Make file executable
-	`chmod +x <filename>`
+`chmod +x <filename>`
 
 ## Get IP address
 	`ip -4 addr | grep -oP '(?<=inet\s)\d+(\.\d+){3}'`
