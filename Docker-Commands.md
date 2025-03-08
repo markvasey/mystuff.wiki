@@ -13,3 +13,7 @@ Note: press q to exit!
 ## Docker Desktop
 
 Launch from Applications
+
+## Remove unused images
+
+`docker system prune`
