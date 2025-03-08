@@ -1,6 +1,6 @@
 # To Do
 
-1. Synchronise GNote to Dropbox/Apps
+1. ~~Synchronise GNote to Dropbox/Apps~~
     
 1. pgAdmin4
 
