@@ -26,6 +26,10 @@
 ## Top Processes
 `ps -e -o cmd,%cpu,%mem --sort=-%cpu | head -n 6`
 
+## Network usage
+
+`sudo nethogs`
+
 ## View disks
 (get disk name eg "sdb" from this command to use in the parted commands, below)\
 `lsblk `
