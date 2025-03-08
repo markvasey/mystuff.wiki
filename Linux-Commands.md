@@ -30,6 +30,10 @@
 (get disk name eg "sdb" from this command to use in the parted commands, below)\
 `lsblk `
 
+## Find disk space - largest files
+
+`du -h / | grep '[0-9\,]\+G'`
+
 ## Create partition table on USB drive
 `parted /dev/sdb  mklabel gpt`\
 `parted /dev/sdb  mkpart primary 0% 100%`\
