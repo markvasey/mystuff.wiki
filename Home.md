@@ -31,8 +31,8 @@
 `lsblk `
 
 ## Create partition table on USB drive
-`parted /dev/sdb  mklabel gpt
-`parted /dev/sdb  mkpart primary 0% 100%
+`parted /dev/sdb  mklabel gpt`
+`parted /dev/sdb  mkpart primary 0% 100%`
 `mkfs.ext4  /dev/sdb1`
 
 ## OS Version
