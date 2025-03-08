@@ -24,9 +24,9 @@ In mysql prompt:
 
 This changes the root password to "password"
 
-`SELECT user,host,authentication_string,plugin FROM mysql.user WHERE user='root';`
-`ALTER USER 'root'@'localhost' IDENTIFIED WITH 'mysql_native_password' BY 'password';`
-`FLUSH PRIVILEGES;`
+`SELECT user,host,authentication_string,plugin FROM mysql.user WHERE user='root';`\
+`ALTER USER 'root'@'localhost' IDENTIFIED WITH 'mysql_native_password' BY 'password';`\
+`FLUSH PRIVILEGES;`\
 `quit`
 
 ### Logging into mysql with root and password:
