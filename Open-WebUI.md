@@ -4,9 +4,9 @@
 
 ## Models tried
 
-| Model    | Params | Memory | Disk Space |
-| -------- | ------- |  |  |
-| deepseek-r1:32b  | 32b    |  |  |
+| Model    | Params | Memory | Disk Space |\
+| -------- | ------- |  |  |\
+| deepseek-r1:32b  | 32b    |  |  |\
 
 
 ## Launch Ollama WebUI
