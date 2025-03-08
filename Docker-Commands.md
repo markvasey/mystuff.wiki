@@ -9,3 +9,7 @@
 `sudo systemctl status docker`
 
 Note: press q to exit!
+
+## Docker Desktop
+
+Launch from Applications
