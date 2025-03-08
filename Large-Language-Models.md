@@ -1,7 +1,7 @@
 ## Models tried
 
 
-| Model    | Params | Memory | Disk Space | Query | Answer | CPU Intensive | Response Time | Power |
+| Model    | Params | Memory | Disk Space | Query | Answer | CPU Intensive | Response Time | Power<br>(watt-hour) |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | deepseek-r1:32b  | 32 billion    | 21.2 Gb | 31 Gb | Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy?<br>Summarise 27Kb text upload | 468 words<br>611 words<br>xx words | 16 cores, 100%x | 5 minutes (~1 word / second) <br> 13 minutes<br> xx minutes| 5kW<br>15kW<br>x kW
 
