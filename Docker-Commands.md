@@ -17,3 +17,7 @@ Launch from Applications
 ## Remove unused images
 
 `docker system prune`
+
+## Location of docker images
+
+`/.docker/desktop/vms/0/data`
