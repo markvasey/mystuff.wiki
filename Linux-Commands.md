@@ -30,6 +30,10 @@
 
 `sudo nethogs`
 
+## View CPU Info
+
+`lscpu`
+
 ## View disks
 (get disk name eg "sdb" from this command to use in the parted commands, below)\
 `lsblk `
