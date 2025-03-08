@@ -4,7 +4,6 @@
     
 1. pgAdmin4
 
-1. Find a git GUI
 
 
 # Commands Library 
