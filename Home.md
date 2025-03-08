@@ -4,39 +4,39 @@
 `chmod +x <filename>`
 
 ## Get IP address
-	`ip -4 addr | grep -oP '(?<=inet\s)\d+(\.\d+){3}'`
-	`ifconfig`
-	`ip addr show`
+`ip -4 addr | grep -oP '(?<=inet\s)\d+(\.\d+){3}'`
+`ifconfig`
+`ip addr show`
 
 ## Get hostname
-	`hostname`
+`hostname`
 
 ## Check if port in use
-	`nc -zv localhost 80`
+`nc -zv localhost 80`
 
 ## View path env variable
-	`echo $PATH`
+`echo $PATH`
 
 ## Appending to the path env 
-	`export path/folder:$PATH`
+`export path/folder:$PATH`
 
 ## Speed Test
- 	`speedtest --secure --simple`
+`speedtest --secure --simple`
 
 ## Top Processes
-	`ps -e -o cmd,%cpu,%mem --sort=-%cpu | head -n 6`
+`ps -e -o cmd,%cpu,%mem --sort=-%cpu | head -n 6`
 
 ## View disks
-	(get disk name eg "sdb" from this command to use in the parted commands, below)
-	`lsblk `
+(get disk name eg "sdb" from this command to use in the parted commands, below)
+`lsblk `
 
 ## Create partition table on USB drive
-	`parted /dev/sdb  mklabel gpt`
-	`parted /dev/sdb  mkpart primary 0% 100%`
-	`mkfs.ext4  /dev/sdb1`
+`parted /dev/sdb  mklabel gpt`
+`parted /dev/sdb  mkpart primary 0% 100%`
+`mkfs.ext4  /dev/sdb1`
 
 ## OS Version
-	`lsb_release -a`
+`lsb_release -a`
 
 ## Backup Dropbox to USB Drive
 
