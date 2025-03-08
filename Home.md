@@ -27,7 +27,7 @@
 `ps -e -o cmd,%cpu,%mem --sort=-%cpu | head -n 6`
 
 ## View disks
-(get disk name eg "sdb" from this command to use in the parted commands, below)
+(get disk name eg "sdb" from this command to use in the parted commands, below)\
 `lsblk `
 
 ## Create partition table on USB drive
