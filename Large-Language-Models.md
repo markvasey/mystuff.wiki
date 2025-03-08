@@ -1,7 +1,7 @@
 ## Models tried
 
 
-| Model    | Params<br>(bn) | Memory<br>(GB) | Disk Space<br>(GB) | Query<br>(words) | Answer | CPU Intensive | Response Time<br>(mins) | Power<br>(watt-hour) |
+| Model    | Params<br>(bn) | Memory<br>(GB) | Disk Space<br>(GB) | Query | Answer<br>(words) | CPU Intensive | Response Time<br>(mins) | Power<br>(watt-hour) |
 | -------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | deepseek-r1:32b  | 32    | 21.2 | 31| Tell me an interesting fact about the Romans<br>is Donald Trump a Russian spy?<br>Summarise 27Kb text upload | 468<br>611<br>xx | 16 cores, 100%x | 5 (~1 word / second) <br> 13<br> xx| 5<br>15<br>x 
 
