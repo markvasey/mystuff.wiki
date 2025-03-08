@@ -5,9 +5,10 @@
 ## Models tried
 
 ```markdown
+
 | Model    | Params | Memory | Disk Space |
 | -------- | ------- | ------- | ------- |
-| deepseek-r1:32b  | 32b    |  | 21.2Gb |
+| deepseek-r1:32b  | 32b    | 21.2Gb | ... |
 
 ```
 
