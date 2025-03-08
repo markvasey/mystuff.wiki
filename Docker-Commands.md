@@ -1,4 +1,4 @@
-# Docker Commands
+# Commands
 
 ## Get Version
 
