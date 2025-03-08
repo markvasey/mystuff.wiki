@@ -14,6 +14,10 @@ Note: press q to exit!
 
 Launch from Applications
 
+If doesn't start, try:
+
+`systemctl --user restart docker-desktop`
+
 ## Remove unused images
 
 `docker system prune`
