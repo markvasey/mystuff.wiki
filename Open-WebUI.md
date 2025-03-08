@@ -20,9 +20,7 @@
 
 ### PC CPUs Spec
 
-CPU(s):                   16
-  On-line CPU(s) list:    0-15
-Vendor ID:                GenuineIntel
+<pre>Vendor ID:                GenuineIntel
   Model name:             13th Gen Intel(R) Core(TM) i7-1360P
     CPU family:           6
     Model:                186
@@ -49,3 +47,4 @@ Caches (sum of all):
 NUMA:                     
   NUMA node(s):           1
   NUMA node0 CPU(s):      0-15
+</pre>
