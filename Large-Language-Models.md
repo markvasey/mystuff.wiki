@@ -16,11 +16,11 @@
 
 ### PC CPU/GPU Spec
 
-[Intel Spec sheet](https://www.intel.com/content/www/us/en/products/sku/232155/intel-core-i71360p-processor-18m-cache-up-to-5-00-ghz/specifications.html)
+CPU : [Intel Spec sheet](https://www.intel.com/content/www/us/en/products/sku/232155/intel-core-i71360p-processor-18m-cache-up-to-5-00-ghz/specifications.html)
 * Max Power 64 W
 
-[Intel Spec sheet](https://www.intel.com/content/www/us/en/products/sku/211014/intel-iris-xe-dedicated-graphics-card-80-eu/specifications.html)
-* 
+GPU : [Intel Spec sheet](https://www.intel.com/content/www/us/en/products/sku/211014/intel-iris-xe-dedicated-graphics-card-80-eu/specifications.html)
+* 28 W
 
 <pre>Vendor ID:                GenuineIntel
   Model name:             13th Gen Intel(R) Core(TM) i7-1360P
