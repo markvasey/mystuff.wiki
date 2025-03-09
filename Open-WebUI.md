@@ -16,4 +16,6 @@ Also, see: [Large Language Models](https://github.com/markvasey/mystuff/wiki/Lar
 
 ***
 
+# Ollama running in Dcoker
+
 ![Docker Ollama](https://github.com/markvasey/mystuff/blob/main/Drawings/docker-ollama.gif)
