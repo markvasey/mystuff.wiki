@@ -1,3 +1,6 @@
+
+[Word counter](https://www.grammarly.com/word-counter?utm_source=google&utm_medium=cpc&utm_campaign=22269333103&utm_content=707332485571&utm_term=&target=&targetid=dsa-1999151093501&adgroup=174491959879&device=c&matchtype=&placement=&network=g&extension=&clickid=Cj0KCQiA8q--BhDiARIsAP9tKI1MyqhumlpX3skFjylPXwJ-KXICQNAjesKbMmXWcKW_eQlcEXmEhv4aArHKEALw_wcB&gad_source=1&gclid=Cj0KCQiA8q--BhDiARIsAP9tKI1MyqhumlpX3skFjylPXwJ-KXICQNAjesKbMmXWcKW_eQlcEXmEhv4aArHKEALw_wcB&gclsrc=aw.ds)
+
 ## Models tried
 
 
@@ -8,9 +11,8 @@
 * No faster than ~1 word / second
 
 [Ollama Models](https://ollama.com/search)
-[Word counter](https://www.grammarly.com/word-counter?utm_source=google&utm_medium=cpc&utm_campaign=22269333103&utm_content=707332485571&utm_term=&target=&targetid=dsa-1999151093501&adgroup=174491959879&device=c&matchtype=&placement=&network=g&extension=&clickid=Cj0KCQiA8q--BhDiARIsAP9tKI1MyqhumlpX3skFjylPXwJ-KXICQNAjesKbMmXWcKW_eQlcEXmEhv4aArHKEALw_wcB&gad_source=1&gclid=Cj0KCQiA8q--BhDiARIsAP9tKI1MyqhumlpX3skFjylPXwJ-KXICQNAjesKbMmXWcKW_eQlcEXmEhv4aArHKEALw_wcB&gclsrc=aw.ds)
 
-[Some models](https://nullprogram.com/blog/2024/11/10/)
+[Some models reviewed](https://nullprogram.com/blog/2024/11/10/)
 
 ***
 
