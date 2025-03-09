@@ -1,1 +1,0 @@
-[Electricity consumption around the home](https://www.nea.org.uk/wp-content/uploads/2022/03/Electricity-Consumption-Around-the-Home.pdf)
