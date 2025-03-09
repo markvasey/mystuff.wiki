@@ -10,3 +10,4 @@
 
 * 4 x GPU
 * $45k
+* 1.4kW [Nvidia L40s GPU](https://resources.nvidia.com/en-us-l40s/l40s-datasheet-28413)
