@@ -19,7 +19,7 @@
 CPU : [Intel Spec sheet](https://www.intel.com/content/www/us/en/products/sku/232155/intel-core-i71360p-processor-18m-cache-up-to-5-00-ghz/specifications.html)
 * Max Power 64 W
 
-GPU : [Intel Spec sheet](https://www.intel.com/content/www/us/en/products/sku/211014/intel-iris-xe-dedicated-graphics-card-80-eu/specifications.html) [Iris XE explained](https://9meters.com/technology/graphics/intel-iris-xe-graphics)
+GPU : [Intel Spec sheet](https://www.intel.com/content/www/us/en/products/sku/211014/intel-iris-xe-dedicated-graphics-card-80-eu/specifications.html) , [Iris XE explained](https://9meters.com/technology/graphics/intel-iris-xe-graphics) - no dedicated VRAM
 * 28 W
 
 <pre>Vendor ID:                GenuineIntel
