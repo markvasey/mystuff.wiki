@@ -10,9 +10,13 @@
 
 * No faster than ~1 word / second
 
+### Model considerations 
+
 [Ollama Models](https://ollama.com/search)
 
 [Some models reviewed](https://nullprogram.com/blog/2024/11/10/)
+
+[Model features & hardware considerations ](https://www.pugetsystems.com/labs/articles/tech-primer-what-hardware-do-you-need-to-run-a-local-llm/)
 
 ***
 
