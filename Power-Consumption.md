@@ -5,3 +5,8 @@
 [Gaming PC PSU](https://www.amazon.co.uk/stores/NZXT/page/0471DA6C-6657-4341-AEC9-C55ABBFC5A8D?store_ref=bl_ast_dp_brandLogo_sto&ref_=cm_sw_r_apin_ast_store_NWW3VFECWME1DNXAB0X0)
 
 * 1.5kW
+
+[Sample server for inference](https://www.pugetsystems.com/solutions/ai-and-hpc-workstations/ai-large-language-models/)
+
+* 4 x GPU
+* $45k
