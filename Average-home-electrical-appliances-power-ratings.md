@@ -1,3 +1,4 @@
 [Electricity consumption around the home](https://www.nea.org.uk/wp-content/uploads/2022/03/Electricity-Consumption-Around-the-Home.pdf)
 [Geforce RTX 4090](https://www.techpowerup.com/gpu-specs/geforce-rtx-4090.c3889)
 * 850 system power draw
+[Gaming PC PSU](I’ve shared a Brand Store on Amazon with you. https://www.amazon.co.uk/stores/NZXT/page/0471DA6C-6657-4341-AEC9-C55ABBFC5A8D?store_ref=bl_ast_dp_brandLogo_sto&ref_=cm_sw_r_apin_ast_store_NWW3VFECWME1DNXAB0X0)
