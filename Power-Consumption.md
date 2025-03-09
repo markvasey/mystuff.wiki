@@ -12,3 +12,4 @@
 * 4 x GPU
 * $45k
 * 1.4kW power for 4 x [Nvidia L40s GPU](https://resources.nvidia.com/en-us-l40s/l40s-datasheet-28413)
+* ~2kW for whole server
