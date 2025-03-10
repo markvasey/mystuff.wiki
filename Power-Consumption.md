@@ -15,4 +15,5 @@
 * ~2kW for whole server
 
 [Learning from the brain to make AI more energy-efficient](https://www.humanbrainproject.eu/en/follow-hbp/news/2023/09/04/learning-brain-make-ai-more-energy-efficient/#:~:text=In%20contrast%20to%20power%2Dhungry,monitor%20alone%2C%20in%20sleep%20mode.) - Human brain uses ~20W
+
 [Human Power Plant](https://www.fst.com/news-stories/magazine/renewable-energy/human-power-plant/#:~:text=At%20rest%2C%20the%20human%20body,over%20a%2024%2Dhour%20period.) - At rest, the human body generates an average of 100 watts of output. During sports activities, it reaches 300 to 400 watts. That’s the equivalent of burning 2,000 calories a day. Or, from a different perspective, the energy used by an LED floodlight over a 24-hour period. 
