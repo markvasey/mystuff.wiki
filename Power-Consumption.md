@@ -14,4 +14,4 @@
 * 1.4kW power for 4 x [Nvidia L40s GPU](https://resources.nvidia.com/en-us-l40s/l40s-datasheet-28413)
 * ~2kW for whole server
 
-[Human brain](https://www.humanbrainproject.eu/en/follow-hbp/news/2023/09/04/learning-brain-make-ai-more-energy-efficient/#:~:text=In%20contrast%20to%20power%2Dhungry,monitor%20alone%2C%20in%20sleep%20mode.) - 20W
+[Learning from the brain to make AI more energy-efficient](https://www.humanbrainproject.eu/en/follow-hbp/news/2023/09/04/learning-brain-make-ai-more-energy-efficient/#:~:text=In%20contrast%20to%20power%2Dhungry,monitor%20alone%2C%20in%20sleep%20mode.) - Human brain uses ~20W
