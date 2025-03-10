@@ -1,5 +1,8 @@
 [Electricity consumption around the home](https://www.nea.org.uk/wp-content/uploads/2022/03/Electricity-Consumption-Around-the-Home.pdf)
 
+![image](https://github.com/user-attachments/assets/c2d5073f-2931-4683-8865-8373fa946271)
+
+
 [Geforce RTX 4090](https://www.techpowerup.com/gpu-specs/geforce-rtx-4090.c3889)
 * 850W system power draw
 
