@@ -18,6 +18,6 @@ Also, see: [Large Language Models](https://github.com/markvasey/mystuff/wiki/Lar
 
 # Ollama running in Docker
 
-![Open WebUI chat screenshot](https://images.app.goo.gl/FJQpezKWzr5RMUNXA)
+![Open WebUI chat screenshot](https://alphasec.io/content/images/2024/05/Open-webui-dashboard.png)
 
 ![Docker Ollama](https://github.com/markvasey/mystuff/blob/main/Drawings/docker-ollama.gif)
