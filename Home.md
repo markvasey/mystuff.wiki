@@ -1,6 +1,6 @@
 # To Do
 
-1. Open Telemetry
+1. Open Telemetry - [Quick Start](https://opentelemetry.io/docs/collector/quick-start/)
 1. linux icloud notes [Swe-HimelRana/icloud-notes: iCloud notes app for Linux Desktop - GitHub](https://github.com/Swe-HimelRana/icloud-notes)
 1. ~~Synchronise GNote to Dropbox/Apps~~
     
