@@ -20,6 +20,8 @@ Also, see: [Large Language Models](https://github.com/markvasey/mystuff/wiki/Lar
 
 [Open-Source ChatGPT UI Alternative with Open WebUI](https://alphasec.io/open-source-chatgpt-ui-alternative-with-open-webui/)
 
+[Opeb WebUI](https://mydeveloperplanet.com/2025/02/05/explore-open-webui-your-offline-ai-interface/)
+
 ## Example web page (from Google)
 
 ![Open WebUI chat screenshot](https://alphasec.io/content/images/2024/05/Open-webui-dashboard.png)
